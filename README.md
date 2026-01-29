@@ -91,7 +91,7 @@ This view was used to:
 
 ---
 
-## 🚀 Next Improvements
+##  Next Improvements
 - Simulate authentication failures for detection testing
 - Create custom Wazuh rules
 - Integrate Suricata for network-based detections
